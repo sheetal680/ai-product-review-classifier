@@ -1,0 +1,11 @@
+review,sentiment
+"Excellent product, works perfectly",positive
+"Worst quality, totally disappointed",negative
+"Very useful and good value",positive
+"Stopped working in 2 days",negative
+"Highly recommend this product",positive
+"Poor build quality",negative
+"Value for money",positive
+"Not worth the price",negative
+"Great performance",positive
+"Terrible experience",negative
